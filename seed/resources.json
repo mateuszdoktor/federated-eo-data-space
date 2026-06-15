@@ -1,0 +1,223 @@
+[
+  {
+    "id": "sentinel-1",
+    "name": "Sentinel-1",
+    "provider": "ESA / Copernicus",
+    "federation_node": "copernicus-dataspace",
+    "sensor_type": "SAR",
+    "products": ["GRD", "SLC", "OCN"],
+    "spatial_resolution_m": 10,
+    "revisit_days": 6,
+    "temporal_coverage_start": "2014-04-03",
+    "access_url": "https://dataspace.copernicus.eu",
+    "access_type": "open",
+    "license": "Copernicus open access",
+    "operational_requirements": [
+      "flood_detection",
+      "cloudy_conditions",
+      "night_operations",
+      "flood_extent_assessment"
+    ],
+    "strengths": [
+      "all-weather imaging",
+      "day and night operations",
+      "cloud-penetrating SAR"
+    ],
+    "limitations": [
+      "complex preprocessing required",
+      "speckle noise",
+      "requires SAR expertise"
+    ],
+    "description": "C-band SAR satellite providing all-weather, day-and-night imagery. Essential for flood monitoring as it operates independently of cloud cover and illumination conditions."
+  },
+  {
+    "id": "sentinel-2",
+    "name": "Sentinel-2",
+    "provider": "ESA / Copernicus",
+    "federation_node": "copernicus-dataspace",
+    "sensor_type": "Multispectral optical",
+    "products": ["L1C", "L2A"],
+    "spatial_resolution_m": 10,
+    "revisit_days": 5,
+    "temporal_coverage_start": "2015-06-23",
+    "access_url": "https://dataspace.copernicus.eu",
+    "access_type": "open",
+    "license": "Copernicus open access",
+    "operational_requirements": [
+      "flood_detection",
+      "flood_extent_assessment"
+    ],
+    "strengths": [
+      "high resolution",
+      "free access",
+      "good spectral coverage"
+    ],
+    "limitations": [
+      "blocked by clouds",
+      "daylight only",
+      "no SAR capability"
+    ],
+    "description": "High-resolution multispectral optical satellite for land monitoring. Provides 10m resolution imagery useful for flood extent assessment in cloud-free conditions."
+  },
+  {
+    "id": "sentinel-3",
+    "name": "Sentinel-3",
+    "provider": "ESA / Copernicus",
+    "federation_node": "copernicus-dataspace",
+    "sensor_type": "OLCI / SLSTR",
+    "products": ["OLCI L1B", "SLSTR L2 WST"],
+    "spatial_resolution_m": 300,
+    "revisit_days": 2,
+    "temporal_coverage_start": "2016-02-16",
+    "access_url": "https://dataspace.copernicus.eu",
+    "access_type": "open",
+    "license": "Copernicus open access",
+    "operational_requirements": [
+      "flood_extent_assessment"
+    ],
+    "strengths": [
+      "large swath width",
+      "frequent revisit",
+      "sea surface temperature"
+    ],
+    "limitations": [
+      "low spatial resolution (300m)",
+      "cloud-affected optical bands",
+      "not suitable for detailed flood mapping"
+    ],
+    "description": "Ocean and land colour instrument satellite with 300m resolution and 2-day revisit cycle. Investigated but has limited direct use for local flood mapping due to low spatial resolution."
+  },
+  {
+    "id": "copernicus-ems",
+    "name": "Copernicus EMS",
+    "provider": "European Commission / JRC",
+    "federation_node": "copernicus-ems-node",
+    "sensor_type": "Derived product (multi-source)",
+    "products": ["Rapid Mapping", "Risk and Recovery", "EFAS"],
+    "spatial_resolution_m": null,
+    "revisit_days": null,
+    "temporal_coverage_start": "2012-01-01",
+    "access_url": "https://emergency.copernicus.eu",
+    "access_type": "open",
+    "license": "Copernicus open access",
+    "operational_requirements": [
+      "flood_detection",
+      "flood_extent_assessment",
+      "emergency_response"
+    ],
+    "strengths": [
+      "ready-to-use crisis products",
+      "rapid activation",
+      "authoritative source"
+    ],
+    "limitations": [
+      "on-demand only (not continuous)",
+      "activation required",
+      "dependent on upstream imagery"
+    ],
+    "description": "Emergency mapping service providing rapid response products for crisis situations including floods. On-demand service activated for major emergency events, delivering authoritative delineation maps."
+  },
+  {
+    "id": "clms",
+    "name": "Copernicus Land Monitoring Service",
+    "provider": "European Environment Agency",
+    "federation_node": "clms-node",
+    "sensor_type": "Derived product (multi-source)",
+    "products": [
+      "CORINE Land Cover",
+      "Urban Atlas",
+      "High Resolution Layers",
+      "Digital Elevation Model"
+    ],
+    "spatial_resolution_m": 10,
+    "revisit_days": null,
+    "temporal_coverage_start": "1990-01-01",
+    "access_url": "https://land.copernicus.eu",
+    "access_type": "open",
+    "license": "Copernicus open access",
+    "operational_requirements": [
+      "flood_extent_assessment",
+      "emergency_response"
+    ],
+    "strengths": [
+      "reference land cover data",
+      "free access",
+      "pan-European coverage"
+    ],
+    "limitations": [
+      "not real-time",
+      "periodic updates only",
+      "not a monitoring service"
+    ],
+    "description": "Pan-European land monitoring service providing reference land cover, urban atlas, and elevation data. Used as background reference layer for flood extent assessment and emergency response planning."
+  },
+  {
+    "id": "eumetsat-msg",
+    "name": "EUMETSAT Meteosat / MSG",
+    "provider": "EUMETSAT",
+    "federation_node": "eumetsat-node",
+    "sensor_type": "Geostationary optical / IR",
+    "products": ["SEVIRI L1B", "precipitation products", "cloud analysis"],
+    "spatial_resolution_m": 3000,
+    "revisit_days": null,
+    "temporal_coverage_start": "2004-01-01",
+    "access_url": "https://data.eumetsat.int",
+    "access_type": "registration",
+    "license": "EUMETSAT data policy",
+    "operational_requirements": [
+      "cloudy_conditions",
+      "night_operations",
+      "emergency_response"
+    ],
+    "strengths": [
+      "very high temporal frequency (15 min)",
+      "continuous coverage",
+      "precipitation estimation"
+    ],
+    "limitations": [
+      "very low spatial resolution",
+      "no surface detail",
+      "requires registration"
+    ],
+    "description": "Geostationary meteorological satellite providing 15-minute repeat cycle imagery over Europe and Africa. Valuable for near real-time weather monitoring and precipitation estimation in support of flood early warning."
+  },
+  {
+    "id": "copernicus-dataspace-ecosystem",
+    "name": "Copernicus Data Space Ecosystem",
+    "provider": "ESA / Copernicus",
+    "federation_node": "copernicus-dataspace",
+    "sensor_type": "Platform (access service)",
+    "products": [
+      "Sentinel-1",
+      "Sentinel-2",
+      "Sentinel-3",
+      "Sentinel-5P data access",
+      "OData API",
+      "STAC API"
+    ],
+    "spatial_resolution_m": null,
+    "revisit_days": null,
+    "temporal_coverage_start": "2023-01-01",
+    "access_url": "https://dataspace.copernicus.eu",
+    "access_type": "open",
+    "license": "Copernicus open access",
+    "operational_requirements": [
+      "flood_detection",
+      "flood_extent_assessment",
+      "cloudy_conditions",
+      "night_operations",
+      "emergency_response"
+    ],
+    "strengths": [
+      "unified access to all Sentinel data",
+      "open registration",
+      "supports OData and STAC protocols"
+    ],
+    "limitations": [
+      "requires registration",
+      "bandwidth limits for bulk download",
+      "cloud processing credits needed for large volumes"
+    ],
+    "description": "Unified platform for accessing all Copernicus Sentinel mission data. Provides OData and STAC API interfaces to Sentinel-1, -2, -3 and -5P archives for flood monitoring and environmental applications."
+  }
+]

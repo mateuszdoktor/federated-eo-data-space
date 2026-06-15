@@ -1,0 +1,34 @@
+{
+  "static_resources": [
+    {
+      "id": "eumetsat-msg",
+      "name": "EUMETSAT Meteosat / MSG",
+      "provider": "EUMETSAT",
+      "federation_node": "eumetsat-node",
+      "sensor_type": "Geostationary optical / IR",
+      "products": ["SEVIRI L1B", "precipitation products", "cloud analysis"],
+      "spatial_resolution_m": 3000,
+      "revisit_days": null,
+      "temporal_coverage_start": "2004-01-01",
+      "access_url": "https://data.eumetsat.int",
+      "access_type": "registration",
+      "license": "EUMETSAT data policy",
+      "operational_requirements": [
+        "cloudy_conditions",
+        "night_operations",
+        "emergency_response"
+      ],
+      "strengths": [
+        "very high temporal frequency (15 min)",
+        "continuous coverage",
+        "precipitation estimation"
+      ],
+      "limitations": [
+        "very low spatial resolution (3 km)",
+        "no surface detail visible",
+        "requires registration at eoportal.eumetsat.int"
+      ],
+      "description": "Geostationary meteorological satellite providing 15-minute repeat cycle imagery over Europe and Africa. Valuable for near real-time weather monitoring and precipitation estimation in support of flood early warning."
+    }
+  ]
+}

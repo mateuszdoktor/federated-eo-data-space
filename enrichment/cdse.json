@@ -1,0 +1,135 @@
+{
+  "_comment": "Overlay fields applied on top of live CDSE STAC collection metadata. Keys match STAC collection IDs.",
+  "collections": {
+    "SENTINEL-1": {
+      "id": "sentinel-1",
+      "name": "Sentinel-1",
+      "temporal_coverage_start": "2014-04-03",
+      "description": "C-band SAR satellite providing all-weather, day-and-night imagery. Essential for flood monitoring as it operates independently of cloud cover and illumination conditions.",
+      "provider": "ESA / Copernicus",
+      "federation_node": "copernicus-dataspace",
+      "sensor_type": "SAR",
+      "products": ["GRD", "SLC", "OCN"],
+      "spatial_resolution_m": 10,
+      "revisit_days": 6,
+      "access_url": "https://dataspace.copernicus.eu",
+      "access_type": "open",
+      "license": "Copernicus open access",
+      "operational_requirements": [
+        "flood_detection",
+        "cloudy_conditions",
+        "night_operations",
+        "flood_extent_assessment"
+      ],
+      "strengths": [
+        "all-weather imaging",
+        "day and night operations",
+        "cloud-penetrating SAR"
+      ],
+      "limitations": [
+        "complex preprocessing required",
+        "speckle noise",
+        "requires SAR expertise"
+      ]
+    },
+    "SENTINEL-2": {
+      "id": "sentinel-2",
+      "name": "Sentinel-2",
+      "temporal_coverage_start": "2015-06-23",
+      "description": "High-resolution multispectral optical satellite for land monitoring. Provides 10m resolution imagery useful for flood extent assessment in cloud-free conditions.",
+      "provider": "ESA / Copernicus",
+      "federation_node": "copernicus-dataspace",
+      "sensor_type": "Multispectral optical",
+      "products": ["L1C", "L2A"],
+      "spatial_resolution_m": 10,
+      "revisit_days": 5,
+      "access_url": "https://dataspace.copernicus.eu",
+      "access_type": "open",
+      "license": "Copernicus open access",
+      "operational_requirements": [
+        "flood_detection",
+        "flood_extent_assessment"
+      ],
+      "strengths": [
+        "high resolution",
+        "free access",
+        "good spectral coverage"
+      ],
+      "limitations": [
+        "blocked by clouds",
+        "daylight only",
+        "no SAR capability"
+      ]
+    },
+    "SENTINEL-3": {
+      "id": "sentinel-3",
+      "name": "Sentinel-3",
+      "temporal_coverage_start": "2016-02-16",
+      "description": "Ocean and land colour instrument satellite with 300m resolution and 2-day revisit cycle. Investigated but has limited direct use for local flood mapping due to low spatial resolution.",
+      "provider": "ESA / Copernicus",
+      "federation_node": "copernicus-dataspace",
+      "sensor_type": "OLCI / SLSTR",
+      "products": ["OLCI L1B", "SLSTR L2 WST"],
+      "spatial_resolution_m": 300,
+      "revisit_days": 2,
+      "access_url": "https://dataspace.copernicus.eu",
+      "access_type": "open",
+      "license": "Copernicus open access",
+      "operational_requirements": [
+        "flood_extent_assessment"
+      ],
+      "strengths": [
+        "large swath width",
+        "frequent revisit",
+        "sea surface temperature"
+      ],
+      "limitations": [
+        "low spatial resolution (300m)",
+        "cloud-affected optical bands",
+        "not suitable for detailed flood mapping"
+      ]
+    }
+  },
+  "static_resources": [
+    {
+      "_comment": "Platform-level resource — not a STAC collection, always sourced from enrichment.",
+      "id": "copernicus-dataspace-ecosystem",
+      "name": "Copernicus Data Space Ecosystem",
+      "provider": "ESA / Copernicus",
+      "federation_node": "copernicus-dataspace",
+      "sensor_type": "Platform (access service)",
+      "products": [
+        "Sentinel-1",
+        "Sentinel-2",
+        "Sentinel-3",
+        "Sentinel-5P data access",
+        "OData API",
+        "STAC API"
+      ],
+      "spatial_resolution_m": null,
+      "revisit_days": null,
+      "temporal_coverage_start": "2023-01-01",
+      "access_url": "https://dataspace.copernicus.eu",
+      "access_type": "open",
+      "license": "Copernicus open access",
+      "operational_requirements": [
+        "flood_detection",
+        "flood_extent_assessment",
+        "cloudy_conditions",
+        "night_operations",
+        "emergency_response"
+      ],
+      "strengths": [
+        "unified access to all Sentinel data",
+        "open registration",
+        "supports OData and STAC protocols"
+      ],
+      "limitations": [
+        "requires registration",
+        "bandwidth limits for bulk download",
+        "cloud processing credits needed for large volumes"
+      ],
+      "description": "Unified platform for accessing all Copernicus Sentinel mission data. Provides OData and STAC API interfaces to Sentinel-1, -2, -3 and -5P archives for flood monitoring and environmental applications."
+    }
+  ]
+}

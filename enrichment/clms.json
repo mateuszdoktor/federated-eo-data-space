@@ -1,0 +1,39 @@
+{
+  "_comment": "Copernicus Land Monitoring Service has no standardised collection metadata API suitable for our schema. All data is curated here and loaded directly.",
+  "static_resources": [
+    {
+      "id": "clms",
+      "name": "Copernicus Land Monitoring Service",
+      "provider": "European Environment Agency",
+      "federation_node": "clms-node",
+      "sensor_type": "Derived product (multi-source)",
+      "products": [
+        "CORINE Land Cover",
+        "Urban Atlas",
+        "High Resolution Layers",
+        "Digital Elevation Model"
+      ],
+      "spatial_resolution_m": 10,
+      "revisit_days": null,
+      "temporal_coverage_start": "1990-01-01",
+      "access_url": "https://land.copernicus.eu",
+      "access_type": "open",
+      "license": "Copernicus open access",
+      "operational_requirements": [
+        "flood_extent_assessment",
+        "emergency_response"
+      ],
+      "strengths": [
+        "reference land cover data",
+        "free access",
+        "pan-European coverage"
+      ],
+      "limitations": [
+        "not real-time",
+        "periodic updates only",
+        "not a monitoring service"
+      ],
+      "description": "Pan-European land monitoring service providing reference land cover, urban atlas, and elevation data. Used as background reference layer for flood extent assessment and emergency response planning."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "_comment": "Copernicus EMS has no collection metadata API. All data is curated here and loaded directly.",
+  "static_resources": [
+    {
+      "id": "copernicus-ems",
+      "name": "Copernicus EMS",
+      "provider": "European Commission / JRC",
+      "federation_node": "copernicus-ems-node",
+      "sensor_type": "Derived product (multi-source)",
+      "products": ["Rapid Mapping", "Risk and Recovery", "EFAS"],
+      "spatial_resolution_m": null,
+      "revisit_days": null,
+      "temporal_coverage_start": "2012-01-01",
+      "access_url": "https://emergency.copernicus.eu",
+      "access_type": "open",
+      "license": "Copernicus open access",
+      "operational_requirements": [
+        "flood_detection",
+        "flood_extent_assessment",
+        "emergency_response"
+      ],
+      "strengths": [
+        "ready-to-use crisis products",
+        "rapid activation",
+        "authoritative source"
+      ],
+      "limitations": [
+        "on-demand only (not continuous)",
+        "activation required",
+        "dependent on upstream imagery"
+      ],
+      "description": "Emergency mapping service providing rapid response products for crisis situations including floods. On-demand service activated for major emergency events, delivering authoritative delineation maps."
+    }
+  ]
+}
